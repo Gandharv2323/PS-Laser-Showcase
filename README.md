@@ -46,9 +46,9 @@ This page shows how the app works. **The full source is private** because the ap
 
 | Suite | Tests passing |
 |---|---|
-| Flutter app | 502 |
-| Cloudflare Worker | 300 |
-| Firestore access rules, run against the emulator | 238 |
+| Flutter app | 517 |
+| Cloudflare Worker | 359 |
+| Firestore access rules, run against the emulator | 263 |
 
 ## Try the samples
 
