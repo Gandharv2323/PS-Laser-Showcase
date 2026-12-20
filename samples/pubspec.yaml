@@ -1,0 +1,7 @@
+name: ps_laser_samples
+description: Two self-contained modules from the PS Laser app, with their tests.
+publish_to: none
+environment:
+  sdk: ^3.10.0
+dev_dependencies:
+  test: ^1.25.0
