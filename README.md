@@ -4,8 +4,8 @@
 
 <br><br>
 
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Download-1f2430?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=f2761b)](https://play.google.com/store/apps/details?id=com.pslaser.pslaser)
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-1f2430?style=for-the-badge&logo=apple&logoColor=white&labelColor=2257d8)](https://apps.apple.com/in/app/ps-laser/id6822844916)
+<a href="https://play.google.com/store/apps/details?id=com.pslaser.pslaser"><img height="64" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"></a>&nbsp;&nbsp;<a href="https://apps.apple.com/in/app/ps-laser/id6822844916"><img height="48" alt="Download on the App Store" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"></a>
+
 [![App website](https://img.shields.io/badge/Website-info.pslaser.online-1f2430?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7a2fd0)](https://info.pslaser.online)
 
 **Flutter · Dart · Firebase · Cloudflare Workers · TypeScript**
